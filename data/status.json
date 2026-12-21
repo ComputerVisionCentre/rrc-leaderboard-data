@@ -1,4 +1,6 @@
 {
-  "last_checked": "2026-12-16T08:04:07Z",
-  "errors": {}
+  "last_checked": "2026-12-21T08:57:26Z",
+  "errors": {
+    "docvqa-2026/task1": "ConnectTimeout: HTTPSConnectionPool(host='rrc.cvc.uab.es', port=443): Max retries exceeded with url: /?ch=34&com=evaluation&task=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrc.cvc.uab.es', port=443) at 0x7f2986fb92b0>, 'Connection to rrc.cvc.uab.es timed out. (connect timeout=60)'))"
+  }
 }
